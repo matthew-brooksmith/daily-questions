@@ -7,4 +7,6 @@ One postgraduate problem each weekday, taken from official published sources (un
 - `physics/log.md`: citation for every problem
 - `tools/make_pdf.sh`: build script (pandoc + pdflatex)
 
+- `mathematics/pdf/YYYY-MM-DD.pdf`: maths problems (from the maths thread) with a worked solution appended; `mathematics/solutions/`: solution sources
+
 Worked solutions are written for self-study and are not official mark schemes.
