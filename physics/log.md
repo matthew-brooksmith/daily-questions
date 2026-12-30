@@ -22,3 +22,4 @@
 | 2026-12-25 | Quantum field theory | Cambridge Maths Tripos Part III, Paper 301 Quantum Field Theory, 31 May 2021, Q2 (Dyson/Wick, Phi phi -> Phi phi scattering amplitude in scalar Yukawa theory) |
 | 2026-12-28 | Special relativity | University of Oklahoma PhD Qualifying Exam, E&M Qualifier 1, January 2025, Problem 4 (force transformation, fields of moving charge, B of a line current from electrostatics) |
 | 2026-12-29 | Electromagnetism | University of Oklahoma PhD Qualifying Exam, E&M Qualifier 1, January 2024, Problem 4 (plane wave, Poynting flux, Larmor, Thomson cross section) |
+| 2026-12-30 | GR (linearised gravity, rotating star) | Cambridge Part III Paper 309 (2023), Q3 |
