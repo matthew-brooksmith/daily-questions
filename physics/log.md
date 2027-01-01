@@ -24,3 +24,4 @@
 | 2026-12-29 | Electromagnetism | University of Oklahoma PhD Qualifying Exam, E&M Qualifier 1, January 2024, Problem 4 (plane wave, Poynting flux, Larmor, Thomson cross section) |
 | 2026-12-30 | GR (linearised gravity, rotating star) | Cambridge Part III Paper 309 (2023), Q3 |
 | 2026-12-31 | Quantum mechanics | University of Oklahoma PhD Qualifying Exam, Quantum Mechanics, Spring 2025, Problem 2 (variational method, Gaussian trial function for hydrogen) |
+| 2027-01-01 | Quantum field theory | Cambridge Maths Tripos Part III, Paper 301 Quantum Field Theory, 1 June 2023, Q2 (Dyson/Wick, complex scalar pair creation via real scalar exchange, COM threshold) |
